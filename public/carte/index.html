@@ -48,15 +48,15 @@ a.btn:focus-visible,.lang button:focus-visible{outline:3px solid var(--gold);out
 <div class="pics" aria-hidden="true"><img src="a.jpg" alt=""><img src="b.jpg" alt=""><img src="c.jpg" alt=""></div>
 <p class="who" data-fr="Les frères <b>Ahmed et Hicham Chliah</b>" data-en="Brothers <b>Ahmed and Hicham Chliah</b>">Les frères <b>Ahmed et Hicham Chliah</b></p>
 <nav>
-<a class="btn main" id="wa" href="https://wa.me/212623274050?text=Bonjour%2C%20je%20vous%20contacte%20depuis%20votre%20carte%20de%20visite."><span data-fr="Écrire sur WhatsApp" data-en="Message on WhatsApp">Écrire sur WhatsApp</span></a>
+<a class="btn main" id="wa" href="https://wa.me/212724494982?text=Bonjour%2C%20je%20vous%20contacte%20depuis%20votre%20carte%20de%20visite."><span data-fr="Écrire sur WhatsApp" data-en="Message on WhatsApp">Écrire sur WhatsApp</span></a>
 <a class="btn" href="https://jabalrifcrafts.com"><span data-fr="Voir tous nos tapis" data-en="See all our rugs">Voir tous nos tapis</span></a>
 <a class="btn" href="https://www.instagram.com/jabal_rif_de_tanja_/"><span data-fr="Suivre sur Instagram" data-en="Follow on Instagram">Suivre sur Instagram</span></a>
 <a class="btn" href="https://www.google.com/maps/search/?api=1&query=12+rue+Hadj+Mohamed+Torres+Tanger+Maroc"><span data-fr="Nous trouver à Tanger" data-en="Find us in Tangier">Nous trouver à Tanger</span></a>
 <a class="btn" href="jabal-rif-de-tanja.vcf" download><span data-fr="Enregistrer le contact" data-en="Save contact">Enregistrer le contact</span></a>
 </nav>
 <div class="info">
-<div class="num">+212 623 274 050</div>
 <div class="num">+212 724 494 982</div>
+<div class="num">+212 623 274 050</div>
 <div>12 rue Hadj Mohamed Torres, Tanger, Maroc</div>
 <div><a href="https://jabalrifcrafts.com">jabalrifcrafts.com</a></div>
 <div><a href="https://www.instagram.com/jabal_rif_de_tanja_/">@jabal_rif_de_tanja_</a></div>
@@ -69,7 +69,7 @@ var wa={fr:"Bonjour, je vous contacte depuis votre carte de visite.",en:"Hello, 
 function set(l){
  document.documentElement.lang=l;
  document.querySelectorAll('[data-fr]').forEach(function(e){e.innerHTML=e.getAttribute('data-'+l)});
- document.getElementById('wa').href='https://wa.me/212623274050?text='+encodeURIComponent(wa[l]);
+ document.getElementById('wa').href='https://wa.me/212724494982?text='+encodeURIComponent(wa[l]);
  document.getElementById('fr').setAttribute('aria-pressed',l==='fr');
  document.getElementById('en').setAttribute('aria-pressed',l==='en');
  try{localStorage.setItem('lang',l)}catch(e){}
