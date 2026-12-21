@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jabal Rif de Tanja – Carte de visite</title>
+<meta name="description" content="Tapis, couvertures, coussins et sacs faits main dans le Rif. Livraison dans le monde entier.">
+<meta property="og:title" content="Jabal Rif de Tanja">
+<meta property="og:description" content="Artisanat du Rif fait main et sur mesure. Tanger, Maroc.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#16302b;--bg2:#1d3b35;--ink:#f6efe2;--mute:#b9c7bf;--gold:#e0a73a;--red:#b5402a;--wa:#25d366}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;min-height:100vh;display:flex;justify-content:center}
+.card{width:100%;max-width:440px;padding:0 0 28px}
+.zig{height:14px;background:linear-gradient(135deg,var(--gold) 25%,transparent 25%) -7px 0,linear-gradient(225deg,var(--gold) 25%,transparent 25%) -7px 0,linear-gradient(315deg,var(--red) 25%,transparent 25%),linear-gradient(45deg,var(--red) 25%,transparent 25%);background-size:14px 14px;background-color:var(--bg2)}
+.lang{display:flex;justify-content:flex-end;gap:6px;padding:12px 16px 0}
+.lang button{background:none;border:1px solid #4a6b62;color:var(--mute);border-radius:999px;padding:4px 12px;font:600 13px Inter;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#1a1a1a}
+header{padding:14px 20px 6px;text-align:center}
+h1{font:700 30px/1.15 'Cinzel Decorative',Georgia,serif;margin:6px 0 8px;letter-spacing:.5px;text-wrap:balance}
+.tag{color:var(--gold);font-weight:600;font-size:14px;letter-spacing:.14em;text-transform:uppercase}
+.sub{color:var(--mute);margin:10px 0 0;text-wrap:balance}
+.pics{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:18px 20px 4px}
+.pics img{width:100%;aspect-ratio:3/4;object-fit:contain;background:#0f211d;border-radius:6px;display:block}
+.who{text-align:center;color:var(--mute);font-size:14px;padding:12px 20px 0}
+.who b{color:var(--ink)}
+nav{display:grid;gap:10px;padding:16px 20px 0}
+a.btn{display:flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;padding:15px 16px;border-radius:10px;font-weight:600;border:1px solid #4a6b62;color:var(--ink);background:var(--bg2)}
+a.btn.main{background:var(--wa);border-color:var(--wa);color:#0b2a16;font-size:17px}
+a.btn:focus-visible,.lang button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.info{padding:18px 20px 0;text-align:center;color:var(--mute);font-size:14px}
+.info a{color:var(--ink)}
+.num{font-variant-numeric:tabular-nums}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main class="card">
+<div class="zig"></div>
+<div class="lang"><button id="fr" aria-pressed="true">FR</button><button id="en" aria-pressed="false">EN</button></div>
+<header>
+<div class="tag" data-fr="Fait main · Rif, Maroc" data-en="Handmade · Rif, Morocco">Fait main · Rif, Maroc</div>
+<h1>Jabal Rif de Tanja</h1>
+<p class="sub" data-fr="Tapis, couvertures, coussins et sacs, naturels et sur mesure. Livraison dans le monde entier." data-en="Rugs, blankets, cushions and bags, natural and made to order. Shipped worldwide.">Tapis, couvertures, coussins et sacs, naturels et sur mesure. Livraison dans le monde entier.</p>
+</header>
+<div class="pics" aria-hidden="true"><img src="a.jpg" alt=""><img src="b.jpg" alt=""><img src="c.jpg" alt=""></div>
+<p class="who" data-fr="Les frères <b>Ahmed et Hicham Chliah</b>" data-en="Brothers <b>Ahmed and Hicham Chliah</b>">Les frères <b>Ahmed et Hicham Chliah</b></p>
+<nav>
+<a class="btn main" id="wa" href="https://wa.me/212623274050?text=Bonjour%2C%20je%20vous%20contacte%20depuis%20votre%20carte%20de%20visite."><span data-fr="Écrire sur WhatsApp" data-en="Message on WhatsApp">Écrire sur WhatsApp</span></a>
+<a class="btn" href="https://jabalrifcrafts.com"><span data-fr="Voir tous nos tapis" data-en="See all our rugs">Voir tous nos tapis</span></a>
+<a class="btn" href="https://www.google.com/maps/search/?api=1&query=12+rue+Hadj+Mohamed+Torres+Tanger+Maroc"><span data-fr="Nous trouver à Tanger" data-en="Find us in Tangier">Nous trouver à Tanger</span></a>
+<a class="btn" href="jabal-rif-de-tanja.vcf" download><span data-fr="Enregistrer le contact" data-en="Save contact">Enregistrer le contact</span></a>
+</nav>
+<div class="info">
+<div class="num">+212 623 274 050</div>
+<div>12 rue Hadj Mohamed Torres, Tanger, Maroc</div>
+<div><a href="https://jabalrifcrafts.com">jabalrifcrafts.com</a></div>
+</div>
+<div class="zig" style="margin-top:26px"></div>
+</main>
+<script>
+(function(){
+var wa={fr:"Bonjour, je vous contacte depuis votre carte de visite.",en:"Hello, I am contacting you from your business card."};
+function set(l){
+ document.documentElement.lang=l;
+ document.querySelectorAll('[data-fr]').forEach(function(e){e.innerHTML=e.getAttribute('data-'+l)});
+ document.getElementById('wa').href='https://wa.me/212623274050?text='+encodeURIComponent(wa[l]);
+ document.getElementById('fr').setAttribute('aria-pressed',l==='fr');
+ document.getElementById('en').setAttribute('aria-pressed',l==='en');
+ try{localStorage.setItem('lang',l)}catch(e){}
+}
+document.getElementById('fr').onclick=function(){set('fr')};
+document.getElementById('en').onclick=function(){set('en')};
+var l='fr';try{l=localStorage.getItem('lang')||((navigator.language||'fr').slice(0,2)==='fr'?'fr':'en')}catch(e){}
+set(l==='en'?'en':'fr');
+})();
+</script>
+</body>
+</html>
